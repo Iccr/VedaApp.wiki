@@ -62,7 +62,7 @@ in case if the json file is in same directory. simple pass its name
 
 ### Realm support
 
-you can use --r or --realm switch to get the realm support. 
+you can use **--r** or **--realm** switch to get the realm support. 
 
 ```veda generate model --realm```
 
