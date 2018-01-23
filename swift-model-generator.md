@@ -2,6 +2,16 @@
 
 #### BONUS: You can specify if you are going to use __REALM__ for offline database or not.
 
+#### make sure you have:
+
+```swift 
+import ObjectMapper
+import RealmSwift
+```
+
+in your pod file. 
+and ```pod install``` is success
+
 ### create model from url:
 
 you have to generate a config file. where you can add url and other header setting.
@@ -104,4 +114,3 @@ class Data: Object, Mappable {
 ```
 
 all types and the default values are automatically handled. Even Arrays, either Array of custom class or primitive types are handled by veda apps. 
-
