@@ -6,4 +6,5 @@ This is an attempt to automate the redundant task. Using command line we can gen
 
 
 QR-Scanner: https://github.com/Iccr/VedaApp/wiki/QRScanner
-mode-generator: https://github.com/Iccr/VedaApp/wiki/swift-model-generator
+
+Model-generator: https://github.com/Iccr/VedaApp/wiki/swift-model-generator
