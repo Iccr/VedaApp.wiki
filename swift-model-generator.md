@@ -116,7 +116,7 @@ you can use **-m** switch to get the moya model mapper support.
 this will generate the model ready to use with Moya Model-mapper.
 
 #### Example
-```
+```swift
 import Moya
 import Mapper
 
