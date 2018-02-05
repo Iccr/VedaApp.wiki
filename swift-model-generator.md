@@ -4,11 +4,6 @@
 
 #### make sure you have:
 
-```swift 
-import ObjectMapper
-import RealmSwift
-```
-
 in your pod file. 
 and ```pod install``` is success
 
@@ -109,6 +104,39 @@ class Data: Object, Mappable {
             links <- map["links"]
             relationships <- map["relationships"]
 
+    }
+}
+```
+
+### Moya-ModelMapper Support
+you can use **-m** switch to get the moya model mapper support. 
+
+```veda generate model -m path_to_json_file```
+
+this will generate the model ready to use with Moya Model-mapper.
+
+#### Example
+```
+import Moya
+import Mapper
+
+struct Category: Mappable {
+    let id: String
+    let name: String
+    let isActive: Int
+    
+    init(map: Mapper) throws {
+        id = try map.from(Key.id)
+        name = try map.from(Key.name)
+        isActive = try map.from(Key.isActive)
+        
+    }
+    
+    struct Key {
+        static let id = "_id"
+        static let name = "name"
+        static let isActive = "is_active"
+        
     }
 }
 ```
