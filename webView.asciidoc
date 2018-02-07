@@ -14,7 +14,7 @@ This will generate two files in the folder containing the viewcontroller.swift.
 
 **step 2:** 
 
-"Add_files_to_your_project_like_this":GitHub":https://github.com
+"Add_files_to_your_project_like_this":https://github.com
 
 Add two files generated.
 
