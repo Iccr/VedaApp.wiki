@@ -13,10 +13,7 @@ example:
 This will generate two files in the folder containing the viewcontroller.swift.  
 
 **step 2:** 
-
-"Add_files_to_your_project_like_this":https://github.com
-
-Add two files generated.
+right click on the folder and Add two files generated .
 
 
 **At the End of Your viewcontroller, A function to open the web view is Automatically added.**
